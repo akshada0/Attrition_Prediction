@@ -1,0 +1,7 @@
+department,employees,actual_attrition,avg_risk,high_risk,high_risk_share
+Sales,298,0.245,0.474,51,0.171
+Customer Support,295,0.197,0.419,26,0.088
+HR,82,0.159,0.338,7,0.085
+Operations,310,0.142,0.32,26,0.084
+Engineering,324,0.133,0.299,26,0.08
+Finance,191,0.126,0.271,14,0.073

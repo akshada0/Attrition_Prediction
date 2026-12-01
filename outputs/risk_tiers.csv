@@ -1,0 +1,4 @@
+risk_tier,employees,actual_attrition,avg_risk_score,leavers,lift_vs_average
+High,150,0.667,0.857,100,3.92
+Medium,300,0.373,0.717,112,2.19
+Low,1050,0.041,0.187,43,0.24

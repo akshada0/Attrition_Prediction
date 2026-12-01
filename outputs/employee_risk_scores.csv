@@ -1,0 +1,1501 @@
+employee_id,department,attrition,risk_score,risk_tier
+E1000,Engineering,0,0.0424,Low
+E1001,Engineering,0,0.0784,Low
+E1002,Operations,1,0.2832,Low
+E1003,Engineering,1,0.8534,High
+E1004,Finance,0,0.3304,Low
+E1005,Finance,0,0.1485,Low
+E1006,Customer Support,1,0.5879,Medium
+E1007,Customer Support,0,0.2542,Low
+E1008,Engineering,0,0.4089,Low
+E1009,Sales,1,0.8833,High
+E1010,Customer Support,0,0.1315,Low
+E1011,Engineering,0,0.137,Low
+E1012,Customer Support,0,0.2338,Low
+E1013,Customer Support,0,0.1746,Low
+E1014,Finance,0,0.2129,Low
+E1015,Operations,0,0.8132,High
+E1016,Customer Support,0,0.1571,Low
+E1017,Finance,0,0.1528,Low
+E1018,Operations,0,0.3321,Low
+E1019,Operations,0,0.8159,High
+E1020,Engineering,0,0.1797,Low
+E1021,HR,0,0.1917,Low
+E1022,Operations,0,0.2822,Low
+E1023,Customer Support,0,0.103,Low
+E1024,Operations,0,0.1062,Low
+E1025,Operations,0,0.1988,Low
+E1026,Sales,0,0.3523,Low
+E1027,Engineering,0,0.1446,Low
+E1028,Sales,0,0.2383,Low
+E1029,Engineering,0,0.0854,Low
+E1030,Finance,0,0.2314,Low
+E1031,Operations,0,0.2113,Low
+E1032,Operations,0,0.2495,Low
+E1033,Engineering,0,0.4311,Low
+E1034,Engineering,0,0.1344,Low
+E1035,Customer Support,1,0.668,Medium
+E1036,HR,0,0.669,Medium
+E1037,Operations,0,0.1693,Low
+E1038,Engineering,0,0.3292,Low
+E1039,HR,0,0.8611,High
+E1040,Finance,0,0.1216,Low
+E1041,Sales,0,0.0739,Low
+E1042,Operations,0,0.1238,Low
+E1043,Finance,0,0.1345,Low
+E1044,Engineering,0,0.0557,Low
+E1045,Engineering,0,0.0907,Low
+E1046,Customer Support,0,0.369,Low
+E1047,Finance,0,0.1038,Low
+E1048,Sales,0,0.3468,Low
+E1049,Engineering,0,0.3405,Low
+E1050,Sales,0,0.2716,Low
+E1051,Sales,1,0.4785,Low
+E1052,Customer Support,0,0.8273,High
+E1053,Operations,1,0.8912,High
+E1054,Sales,1,0.7002,Medium
+E1055,Customer Support,0,0.1284,Low
+E1056,Sales,0,0.7424,Medium
+E1057,Customer Support,0,0.1537,Low
+E1058,Engineering,0,0.831,High
+E1059,Finance,0,0.1083,Low
+E1060,Operations,0,0.7261,Medium
+E1061,Engineering,0,0.2055,Low
+E1062,HR,0,0.1134,Low
+E1063,Sales,1,0.849,High
+E1064,Sales,0,0.2358,Low
+E1065,Sales,0,0.0845,Low
+E1066,Engineering,0,0.2414,Low
+E1067,Sales,0,0.2028,Low
+E1068,Engineering,0,0.5964,Medium
+E1069,Operations,1,0.8156,High
+E1070,Engineering,1,0.8378,High
+E1071,Sales,0,0.6434,Medium
+E1072,Sales,0,0.1396,Low
+E1073,Sales,1,0.8829,High
+E1074,Customer Support,0,0.6886,Medium
+E1075,Engineering,0,0.2728,Low
+E1076,Engineering,1,0.9183,High
+E1077,Engineering,0,0.2199,Low
+E1078,Operations,0,0.6007,Medium
+E1079,Customer Support,0,0.7416,Medium
+E1080,Customer Support,0,0.2011,Low
+E1081,Customer Support,0,0.7696,Medium
+E1082,Engineering,1,0.7656,Medium
+E1083,Customer Support,1,0.6109,Medium
+E1084,Engineering,0,0.8594,High
+E1085,Customer Support,0,0.5372,Medium
+E1086,Sales,0,0.3034,Low
+E1087,Engineering,0,0.1265,Low
+E1088,Operations,0,0.7613,Medium
+E1089,Operations,1,0.8623,High
+E1090,Operations,0,0.1751,Low
+E1091,Sales,0,0.1315,Low
+E1092,Finance,0,0.1857,Low
+E1093,Finance,0,0.108,Low
+E1094,Operations,0,0.1133,Low
+E1095,Operations,0,0.1095,Low
+E1096,Operations,0,0.1965,Low
+E1097,Sales,0,0.379,Low
+E1098,Operations,0,0.8451,High
+E1099,Operations,0,0.7746,Medium
+E1100,Finance,0,0.2462,Low
+E1101,Customer Support,0,0.2382,Low
+E1102,Operations,0,0.8669,High
+E1103,Engineering,0,0.1619,Low
+E1104,Customer Support,0,0.0832,Low
+E1105,Sales,0,0.8424,High
+E1106,Finance,0,0.1651,Low
+E1107,Sales,0,0.0683,Low
+E1108,Operations,0,0.062,Low
+E1109,Sales,0,0.2182,Low
+E1110,Customer Support,0,0.0923,Low
+E1111,Operations,0,0.0857,Low
+E1112,Operations,0,0.6887,Medium
+E1113,Operations,0,0.2565,Low
+E1114,Sales,0,0.133,Low
+E1115,Customer Support,1,0.7604,Medium
+E1116,Finance,0,0.0588,Low
+E1117,Sales,1,0.8372,High
+E1118,Finance,0,0.3097,Low
+E1119,Finance,0,0.0673,Low
+E1120,Operations,0,0.1235,Low
+E1121,Customer Support,0,0.3476,Low
+E1122,Operations,0,0.1749,Low
+E1123,Customer Support,0,0.6556,Medium
+E1124,Engineering,1,0.8636,High
+E1125,Finance,0,0.2678,Low
+E1126,Engineering,0,0.0925,Low
+E1127,Customer Support,0,0.1175,Low
+E1128,Engineering,0,0.1361,Low
+E1129,Customer Support,0,0.7773,Medium
+E1130,Sales,0,0.7879,Medium
+E1131,Engineering,0,0.3414,Low
+E1132,Operations,0,0.1686,Low
+E1133,Engineering,0,0.1234,Low
+E1134,Engineering,0,0.1805,Low
+E1135,Sales,0,0.8022,Medium
+E1136,Customer Support,1,0.8758,High
+E1137,Engineering,0,0.828,High
+E1138,Sales,0,0.6549,Medium
+E1139,Finance,1,0.3383,Low
+E1140,Customer Support,0,0.1889,Low
+E1141,Operations,0,0.1616,Low
+E1142,Finance,1,0.3574,Low
+E1143,HR,0,0.062,Low
+E1144,Operations,0,0.1899,Low
+E1145,Engineering,0,0.1611,Low
+E1146,Operations,0,0.3197,Low
+E1147,Engineering,0,0.1403,Low
+E1148,Operations,0,0.1942,Low
+E1149,Sales,0,0.168,Low
+E1150,Operations,1,0.1803,Low
+E1151,Engineering,0,0.4013,Low
+E1152,Sales,0,0.3052,Low
+E1153,Sales,1,0.8077,Medium
+E1154,Operations,0,0.1533,Low
+E1155,Customer Support,0,0.246,Low
+E1156,Engineering,0,0.1535,Low
+E1157,Engineering,0,0.1841,Low
+E1158,Operations,0,0.0384,Low
+E1159,Customer Support,0,0.7601,Medium
+E1160,Finance,0,0.2593,Low
+E1161,Engineering,0,0.0674,Low
+E1162,Sales,1,0.8875,High
+E1163,Customer Support,0,0.1386,Low
+E1164,Finance,0,0.0688,Low
+E1165,Engineering,0,0.1283,Low
+E1166,Finance,0,0.0804,Low
+E1167,Operations,0,0.165,Low
+E1168,Operations,0,0.0879,Low
+E1169,Engineering,0,0.0679,Low
+E1170,Engineering,0,0.2605,Low
+E1171,Sales,0,0.3348,Low
+E1172,Sales,1,0.9039,High
+E1173,Finance,0,0.0941,Low
+E1174,Sales,0,0.235,Low
+E1175,Operations,1,0.8486,High
+E1176,Operations,0,0.1936,Low
+E1177,Finance,0,0.0972,Low
+E1178,Customer Support,0,0.1667,Low
+E1179,Customer Support,0,0.1115,Low
+E1180,Operations,0,0.0749,Low
+E1181,HR,0,0.3448,Low
+E1182,Finance,0,0.0783,Low
+E1183,HR,0,0.171,Low
+E1184,Sales,0,0.6603,Medium
+E1185,Engineering,1,0.7829,Medium
+E1186,Finance,0,0.1556,Low
+E1187,Finance,0,0.1817,Low
+E1188,Customer Support,1,0.327,Low
+E1189,Operations,0,0.0665,Low
+E1190,Operations,0,0.0847,Low
+E1191,Finance,0,0.2506,Low
+E1192,Engineering,0,0.1168,Low
+E1193,Customer Support,1,0.7161,Medium
+E1194,Customer Support,0,0.3305,Low
+E1195,Sales,1,0.801,Medium
+E1196,Customer Support,0,0.6787,Medium
+E1197,Operations,0,0.0614,Low
+E1198,Sales,0,0.19,Low
+E1199,Operations,0,0.0589,Low
+E1200,Engineering,1,0.2399,Low
+E1201,Engineering,0,0.2021,Low
+E1202,Customer Support,0,0.6476,Medium
+E1203,Operations,0,0.2765,Low
+E1204,Sales,1,0.8402,High
+E1205,Operations,0,0.7573,Medium
+E1206,Operations,0,0.162,Low
+E1207,Customer Support,0,0.0573,Low
+E1208,Customer Support,0,0.7979,Medium
+E1209,Engineering,0,0.1394,Low
+E1210,HR,0,0.1206,Low
+E1211,Sales,1,0.8358,High
+E1212,Finance,0,0.1823,Low
+E1213,Operations,0,0.7754,Medium
+E1214,Engineering,0,0.1858,Low
+E1215,Finance,0,0.1522,Low
+E1216,Customer Support,0,0.6798,Medium
+E1217,Engineering,0,0.065,Low
+E1218,Operations,0,0.1971,Low
+E1219,Customer Support,1,0.7421,Medium
+E1220,Sales,0,0.7693,Medium
+E1221,Operations,0,0.4246,Low
+E1222,Finance,0,0.0985,Low
+E1223,Sales,0,0.8142,High
+E1224,Operations,0,0.209,Low
+E1225,HR,0,0.1054,Low
+E1226,Operations,0,0.0308,Low
+E1227,Engineering,0,0.2089,Low
+E1228,Customer Support,0,0.2384,Low
+E1229,Operations,0,0.142,Low
+E1230,Customer Support,0,0.1935,Low
+E1231,Engineering,0,0.1288,Low
+E1232,Sales,1,0.8233,High
+E1233,Operations,0,0.1605,Low
+E1234,Engineering,0,0.0462,Low
+E1235,Customer Support,0,0.833,High
+E1236,Engineering,0,0.1273,Low
+E1237,Engineering,0,0.1076,Low
+E1238,Finance,0,0.1641,Low
+E1239,HR,0,0.215,Low
+E1240,Operations,0,0.0541,Low
+E1241,Operations,0,0.1125,Low
+E1242,Finance,0,0.7615,Medium
+E1243,Sales,0,0.6473,Medium
+E1244,Sales,0,0.0472,Low
+E1245,Sales,0,0.1227,Low
+E1246,Customer Support,0,0.1774,Low
+E1247,Operations,0,0.5942,Medium
+E1248,Engineering,0,0.0633,Low
+E1249,Operations,0,0.7859,Medium
+E1250,Engineering,0,0.1436,Low
+E1251,Operations,0,0.1406,Low
+E1252,Sales,0,0.1095,Low
+E1253,Operations,0,0.6898,Medium
+E1254,Operations,0,0.1753,Low
+E1255,Customer Support,0,0.685,Medium
+E1256,Engineering,0,0.3041,Low
+E1257,Operations,0,0.2,Low
+E1258,HR,0,0.0848,Low
+E1259,HR,1,0.7711,Medium
+E1260,Finance,0,0.8434,High
+E1261,Operations,0,0.1583,Low
+E1262,Engineering,0,0.1504,Low
+E1263,Operations,0,0.1397,Low
+E1264,Engineering,0,0.6579,Medium
+E1265,HR,0,0.1061,Low
+E1266,Sales,0,0.1369,Low
+E1267,Engineering,0,0.1735,Low
+E1268,HR,0,0.8247,High
+E1269,Operations,0,0.125,Low
+E1270,HR,0,0.2062,Low
+E1271,Engineering,0,0.1117,Low
+E1272,Operations,0,0.3111,Low
+E1273,Sales,1,0.6885,Medium
+E1274,Customer Support,0,0.7923,Medium
+E1275,Operations,1,0.8532,High
+E1276,HR,0,0.2402,Low
+E1277,Finance,0,0.0918,Low
+E1278,Customer Support,0,0.1892,Low
+E1279,Operations,0,0.1105,Low
+E1280,Engineering,0,0.2256,Low
+E1281,Operations,0,0.8429,High
+E1282,Sales,0,0.2248,Low
+E1283,Engineering,0,0.1443,Low
+E1284,Engineering,0,0.0782,Low
+E1285,HR,0,0.2571,Low
+E1286,Engineering,0,0.3215,Low
+E1287,Engineering,0,0.1749,Low
+E1288,Engineering,0,0.1725,Low
+E1289,Operations,0,0.0757,Low
+E1290,Sales,0,0.1569,Low
+E1291,Customer Support,0,0.391,Low
+E1292,Finance,0,0.1128,Low
+E1293,Sales,0,0.2046,Low
+E1294,Operations,0,0.0302,Low
+E1295,Customer Support,0,0.7225,Medium
+E1296,Sales,0,0.2844,Low
+E1297,Operations,0,0.7291,Medium
+E1298,Engineering,0,0.1676,Low
+E1299,Sales,1,0.7628,Medium
+E1300,Finance,0,0.0553,Low
+E1301,Finance,0,0.1514,Low
+E1302,Customer Support,0,0.3914,Low
+E1303,Operations,0,0.0541,Low
+E1304,Operations,0,0.0682,Low
+E1305,Customer Support,0,0.2269,Low
+E1306,Sales,0,0.1058,Low
+E1307,Finance,0,0.2126,Low
+E1308,Operations,0,0.1163,Low
+E1309,Engineering,0,0.0661,Low
+E1310,Customer Support,0,0.3249,Low
+E1311,Engineering,0,0.0683,Low
+E1312,Sales,0,0.7511,Medium
+E1313,Operations,0,0.3295,Low
+E1314,Finance,0,0.1247,Low
+E1315,Finance,0,0.0614,Low
+E1316,Customer Support,0,0.1993,Low
+E1317,Sales,0,0.3947,Low
+E1318,Operations,0,0.196,Low
+E1319,Engineering,0,0.0689,Low
+E1320,Engineering,0,0.1997,Low
+E1321,Operations,0,0.209,Low
+E1322,Sales,1,0.7564,Medium
+E1323,Customer Support,0,0.6899,Medium
+E1324,Sales,1,0.7916,Medium
+E1325,Engineering,0,0.2259,Low
+E1326,Engineering,0,0.2159,Low
+E1327,Finance,0,0.1461,Low
+E1328,Finance,0,0.8222,High
+E1329,Customer Support,0,0.2056,Low
+E1330,Sales,0,0.2298,Low
+E1331,Customer Support,0,0.3122,Low
+E1332,Sales,1,0.6654,Medium
+E1333,Customer Support,0,0.1794,Low
+E1334,Customer Support,1,0.744,Medium
+E1335,Customer Support,0,0.393,Low
+E1336,Finance,0,0.3333,Low
+E1337,Engineering,1,0.2918,Low
+E1338,Finance,0,0.092,Low
+E1339,Operations,0,0.2655,Low
+E1340,Engineering,0,0.2731,Low
+E1341,Engineering,0,0.2186,Low
+E1342,Sales,1,0.7371,Medium
+E1343,Customer Support,0,0.2371,Low
+E1344,Customer Support,1,0.8527,High
+E1345,Sales,0,0.439,Low
+E1346,Customer Support,1,0.9051,High
+E1347,Sales,0,0.7256,Medium
+E1348,Engineering,0,0.387,Low
+E1349,Engineering,1,0.0825,Low
+E1350,Sales,1,0.8569,High
+E1351,Operations,0,0.228,Low
+E1352,Operations,0,0.1425,Low
+E1353,Operations,0,0.248,Low
+E1354,Operations,1,0.856,High
+E1355,Engineering,0,0.0978,Low
+E1356,Customer Support,0,0.305,Low
+E1357,Engineering,0,0.1228,Low
+E1358,Operations,0,0.1836,Low
+E1359,Operations,0,0.0469,Low
+E1360,Customer Support,0,0.1246,Low
+E1361,Customer Support,0,0.6789,Medium
+E1362,HR,0,0.0563,Low
+E1363,Sales,0,0.1062,Low
+E1364,Engineering,0,0.1601,Low
+E1365,Customer Support,1,0.8761,High
+E1366,Customer Support,0,0.0451,Low
+E1367,Sales,0,0.6788,Medium
+E1368,Sales,0,0.6366,Medium
+E1369,Operations,1,0.8098,Medium
+E1370,Finance,0,0.1424,Low
+E1371,Engineering,0,0.1335,Low
+E1372,Engineering,0,0.1818,Low
+E1373,Finance,0,0.1675,Low
+E1374,Sales,0,0.1158,Low
+E1375,Engineering,0,0.07,Low
+E1376,Engineering,0,0.7677,Medium
+E1377,Finance,1,0.8225,High
+E1378,Finance,0,0.1854,Low
+E1379,Customer Support,0,0.6848,Medium
+E1380,Operations,1,0.7975,Medium
+E1381,Finance,0,0.1796,Low
+E1382,Operations,0,0.1737,Low
+E1383,Engineering,0,0.155,Low
+E1384,Sales,0,0.6306,Medium
+E1385,Finance,0,0.0675,Low
+E1386,HR,0,0.0753,Low
+E1387,Sales,0,0.7085,Medium
+E1388,Operations,1,0.2924,Low
+E1389,Engineering,0,0.6898,Medium
+E1390,Finance,0,0.2013,Low
+E1391,Operations,1,0.8126,High
+E1392,Sales,0,0.1368,Low
+E1393,Operations,0,0.1024,Low
+E1394,Operations,0,0.0877,Low
+E1395,Operations,1,0.8015,Medium
+E1396,Operations,0,0.124,Low
+E1397,Customer Support,0,0.1584,Low
+E1398,Finance,0,0.1551,Low
+E1399,Operations,0,0.1304,Low
+E1400,Sales,0,0.0446,Low
+E1401,Operations,1,0.9439,High
+E1402,Engineering,0,0.1217,Low
+E1403,Customer Support,1,0.7406,Medium
+E1404,Sales,0,0.2117,Low
+E1405,HR,0,0.223,Low
+E1406,Customer Support,0,0.1249,Low
+E1407,Sales,0,0.743,Medium
+E1408,Sales,0,0.9111,High
+E1409,Customer Support,0,0.4123,Low
+E1410,Engineering,0,0.1607,Low
+E1411,Sales,1,0.8134,High
+E1412,Engineering,1,0.2103,Low
+E1413,Sales,0,0.7893,Medium
+E1414,Operations,0,0.1087,Low
+E1415,Engineering,0,0.2617,Low
+E1416,Engineering,0,0.1653,Low
+E1417,Operations,0,0.1069,Low
+E1418,Customer Support,0,0.7594,Medium
+E1419,Engineering,1,0.6368,Medium
+E1420,Engineering,0,0.1668,Low
+E1421,HR,0,0.1645,Low
+E1422,Operations,0,0.0877,Low
+E1423,HR,0,0.1852,Low
+E1424,Customer Support,0,0.7221,Medium
+E1425,Sales,0,0.8529,High
+E1426,Customer Support,1,0.7563,Medium
+E1427,Engineering,0,0.1497,Low
+E1428,HR,1,0.2599,Low
+E1429,Finance,1,0.8227,High
+E1430,Customer Support,0,0.2136,Low
+E1431,Customer Support,0,0.7432,Medium
+E1432,Engineering,1,0.1489,Low
+E1433,Customer Support,0,0.7713,Medium
+E1434,Sales,0,0.23,Low
+E1435,Sales,0,0.1108,Low
+E1436,Customer Support,0,0.1174,Low
+E1437,Engineering,0,0.1076,Low
+E1438,Operations,0,0.0917,Low
+E1439,Operations,0,0.4173,Low
+E1440,Sales,0,0.1854,Low
+E1441,Sales,0,0.5817,Medium
+E1442,Operations,0,0.1094,Low
+E1443,Operations,1,0.7042,Medium
+E1444,Finance,0,0.6509,Medium
+E1445,Finance,0,0.1157,Low
+E1446,Finance,0,0.1536,Low
+E1447,Sales,0,0.1121,Low
+E1448,Sales,1,0.828,High
+E1449,Finance,0,0.26,Low
+E1450,Finance,0,0.8107,Medium
+E1451,Finance,0,0.0813,Low
+E1452,Sales,0,0.2127,Low
+E1453,Operations,0,0.2058,Low
+E1454,Engineering,0,0.1911,Low
+E1455,Customer Support,1,0.6334,Medium
+E1456,Customer Support,0,0.1602,Low
+E1457,Engineering,0,0.1911,Low
+E1458,Sales,0,0.1272,Low
+E1459,Customer Support,0,0.1456,Low
+E1460,Operations,0,0.323,Low
+E1461,Sales,1,0.8002,Medium
+E1462,Engineering,0,0.2088,Low
+E1463,Sales,0,0.5899,Medium
+E1464,Engineering,0,0.1882,Low
+E1465,Customer Support,0,0.1118,Low
+E1466,Engineering,0,0.1192,Low
+E1467,Sales,0,0.2224,Low
+E1468,Operations,0,0.2036,Low
+E1469,Sales,0,0.8675,High
+E1470,Operations,0,0.273,Low
+E1471,Customer Support,0,0.2157,Low
+E1472,Finance,0,0.2288,Low
+E1473,Sales,0,0.2951,Low
+E1474,Engineering,0,0.2036,Low
+E1475,Operations,0,0.1782,Low
+E1476,HR,0,0.129,Low
+E1477,Engineering,0,0.1876,Low
+E1478,Sales,1,0.7781,Medium
+E1479,Customer Support,0,0.1321,Low
+E1480,Sales,0,0.0749,Low
+E1481,Customer Support,0,0.1736,Low
+E1482,Engineering,0,0.1453,Low
+E1483,Sales,1,0.899,High
+E1484,Sales,1,0.48,Low
+E1485,Operations,0,0.0541,Low
+E1486,Customer Support,0,0.8165,High
+E1487,Operations,0,0.2886,Low
+E1488,Operations,0,0.125,Low
+E1489,Operations,1,0.7742,Medium
+E1490,Sales,0,0.7564,Medium
+E1491,Operations,0,0.0461,Low
+E1492,Sales,1,0.7143,Medium
+E1493,Sales,0,0.8173,High
+E1494,Engineering,0,0.241,Low
+E1495,Customer Support,1,0.8571,High
+E1496,Sales,1,0.679,Medium
+E1497,Sales,0,0.0777,Low
+E1498,Finance,0,0.8017,Medium
+E1499,Customer Support,1,0.8363,High
+E1500,Sales,0,0.3972,Low
+E1501,Sales,0,0.309,Low
+E1502,Operations,0,0.2042,Low
+E1503,Operations,0,0.221,Low
+E1504,Customer Support,0,0.6046,Medium
+E1505,Operations,0,0.0388,Low
+E1506,HR,0,0.1948,Low
+E1507,Finance,0,0.7667,Medium
+E1508,Operations,1,0.7356,Medium
+E1509,Sales,0,0.2097,Low
+E1510,Customer Support,1,0.7274,Medium
+E1511,Sales,1,0.7083,Medium
+E1512,Engineering,0,0.3291,Low
+E1513,Operations,0,0.2039,Low
+E1514,Operations,1,0.8729,High
+E1515,Customer Support,1,0.8889,High
+E1516,Sales,0,0.0752,Low
+E1517,Sales,1,0.7803,Medium
+E1518,Finance,0,0.083,Low
+E1519,Operations,1,0.764,Medium
+E1520,Engineering,0,0.1423,Low
+E1521,Operations,0,0.1407,Low
+E1522,Customer Support,0,0.2865,Low
+E1523,Customer Support,0,0.13,Low
+E1524,Sales,1,0.8488,High
+E1525,Engineering,0,0.1045,Low
+E1526,Engineering,0,0.3676,Low
+E1527,Engineering,0,0.1629,Low
+E1528,Engineering,0,0.0411,Low
+E1529,Customer Support,0,0.0575,Low
+E1530,Operations,0,0.0563,Low
+E1531,Sales,0,0.0663,Low
+E1532,Customer Support,0,0.7629,Medium
+E1533,Sales,1,0.7827,Medium
+E1534,Operations,0,0.2216,Low
+E1535,Engineering,0,0.7748,Medium
+E1536,Operations,0,0.1564,Low
+E1537,Finance,0,0.2831,Low
+E1538,Sales,1,0.6822,Medium
+E1539,Engineering,0,0.1863,Low
+E1540,Operations,0,0.3617,Low
+E1541,Operations,1,0.6056,Medium
+E1542,Finance,0,0.2016,Low
+E1543,Finance,0,0.1491,Low
+E1544,Operations,0,0.2104,Low
+E1545,HR,1,0.8514,High
+E1546,Sales,1,0.8229,High
+E1547,Engineering,0,0.6051,Medium
+E1548,Engineering,0,0.1477,Low
+E1549,Sales,0,0.7202,Medium
+E1550,Finance,1,0.9064,High
+E1551,Finance,0,0.0852,Low
+E1552,Engineering,0,0.1472,Low
+E1553,Customer Support,0,0.1108,Low
+E1554,Sales,0,0.4019,Low
+E1555,Operations,0,0.1419,Low
+E1556,Operations,1,0.8229,High
+E1557,Sales,0,0.4411,Low
+E1558,Engineering,0,0.1359,Low
+E1559,HR,0,0.1495,Low
+E1560,Finance,0,0.082,Low
+E1561,Sales,1,0.852,High
+E1562,Sales,0,0.2026,Low
+E1563,Engineering,0,0.1942,Low
+E1564,Sales,0,0.0721,Low
+E1565,Sales,0,0.9301,High
+E1566,Operations,0,0.109,Low
+E1567,Customer Support,0,0.1574,Low
+E1568,Engineering,0,0.0815,Low
+E1569,Operations,0,0.5605,Medium
+E1570,Customer Support,0,0.3658,Low
+E1571,Engineering,0,0.1719,Low
+E1572,Finance,0,0.074,Low
+E1573,Sales,0,0.4934,Low
+E1574,Engineering,0,0.1127,Low
+E1575,Customer Support,1,0.1148,Low
+E1576,Customer Support,1,0.8149,High
+E1577,Operations,0,0.238,Low
+E1578,Operations,0,0.1241,Low
+E1579,Customer Support,0,0.2421,Low
+E1580,Finance,0,0.1416,Low
+E1581,Operations,0,0.2258,Low
+E1582,Finance,0,0.1251,Low
+E1583,Sales,1,0.8021,Medium
+E1584,Sales,0,0.1415,Low
+E1585,Engineering,0,0.7215,Medium
+E1586,Sales,0,0.118,Low
+E1587,Operations,0,0.1622,Low
+E1588,Customer Support,1,0.8632,High
+E1589,Engineering,0,0.1201,Low
+E1590,Finance,0,0.2081,Low
+E1591,Customer Support,0,0.1943,Low
+E1592,Engineering,0,0.1175,Low
+E1593,Engineering,0,0.197,Low
+E1594,Sales,0,0.7322,Medium
+E1595,Engineering,0,0.1695,Low
+E1596,Customer Support,1,0.3917,Low
+E1597,Customer Support,0,0.1539,Low
+E1598,Engineering,0,0.6874,Medium
+E1599,HR,1,0.7593,Medium
+E1600,Engineering,0,0.1589,Low
+E1601,Engineering,0,0.0981,Low
+E1602,Finance,0,0.1815,Low
+E1603,Sales,0,0.7604,Medium
+E1604,Operations,0,0.6313,Medium
+E1605,Engineering,0,0.2797,Low
+E1606,HR,1,0.922,High
+E1607,Sales,0,0.3002,Low
+E1608,Sales,0,0.7273,Medium
+E1609,Finance,0,0.242,Low
+E1610,Sales,0,0.6357,Medium
+E1611,Operations,0,0.1398,Low
+E1612,Operations,1,0.7815,Medium
+E1613,Sales,0,0.3354,Low
+E1614,Operations,1,0.8853,High
+E1615,Customer Support,0,0.282,Low
+E1616,Sales,0,0.465,Low
+E1617,Engineering,0,0.2979,Low
+E1618,Customer Support,0,0.1909,Low
+E1619,Engineering,0,0.073,Low
+E1620,Operations,0,0.7663,Medium
+E1621,Operations,0,0.737,Medium
+E1622,Operations,0,0.0703,Low
+E1623,Customer Support,0,0.2662,Low
+E1624,Operations,0,0.0867,Low
+E1625,Customer Support,0,0.2111,Low
+E1626,Operations,0,0.1506,Low
+E1627,Sales,0,0.3578,Low
+E1628,Finance,0,0.1624,Low
+E1629,Operations,0,0.0851,Low
+E1630,Engineering,0,0.3095,Low
+E1631,Sales,0,0.1397,Low
+E1632,Operations,1,0.6693,Medium
+E1633,Sales,0,0.0935,Low
+E1634,Customer Support,0,0.8371,High
+E1635,HR,0,0.7063,Medium
+E1636,Operations,0,0.1557,Low
+E1637,Engineering,1,0.2996,Low
+E1638,Engineering,1,0.3169,Low
+E1639,Engineering,0,0.8645,High
+E1640,Customer Support,0,0.4469,Low
+E1641,Operations,0,0.0471,Low
+E1642,Engineering,1,0.8017,Medium
+E1643,Customer Support,0,0.1555,Low
+E1644,Finance,0,0.0935,Low
+E1645,Finance,0,0.1063,Low
+E1646,Engineering,0,0.2024,Low
+E1647,Sales,0,0.5174,Medium
+E1648,Engineering,0,0.1918,Low
+E1649,Engineering,0,0.0821,Low
+E1650,Customer Support,0,0.6718,Medium
+E1651,Engineering,0,0.0729,Low
+E1652,Sales,0,0.2818,Low
+E1653,Finance,0,0.1338,Low
+E1654,Customer Support,0,0.0407,Low
+E1655,Engineering,0,0.8075,Medium
+E1656,Engineering,1,0.6254,Medium
+E1657,Engineering,0,0.1729,Low
+E1658,Sales,0,0.5971,Medium
+E1659,Finance,0,0.6023,Medium
+E1660,Operations,0,0.1414,Low
+E1661,Engineering,0,0.3748,Low
+E1662,Operations,0,0.1021,Low
+E1663,Engineering,0,0.2081,Low
+E1664,Customer Support,0,0.6838,Medium
+E1665,Engineering,0,0.1729,Low
+E1666,Engineering,0,0.3952,Low
+E1667,HR,0,0.7222,Medium
+E1668,Customer Support,1,0.7663,Medium
+E1669,Sales,0,0.7965,Medium
+E1670,Engineering,0,0.3498,Low
+E1671,Sales,0,0.7134,Medium
+E1672,Finance,0,0.0956,Low
+E1673,Operations,0,0.2123,Low
+E1674,Operations,0,0.7333,Medium
+E1675,Customer Support,1,0.7652,Medium
+E1676,Operations,0,0.1031,Low
+E1677,Finance,0,0.2004,Low
+E1678,Engineering,0,0.1734,Low
+E1679,Sales,1,0.7067,Medium
+E1680,Customer Support,0,0.3241,Low
+E1681,Operations,0,0.1935,Low
+E1682,Finance,0,0.1932,Low
+E1683,Customer Support,0,0.1087,Low
+E1684,Operations,0,0.1517,Low
+E1685,Finance,0,0.1054,Low
+E1686,Engineering,0,0.2475,Low
+E1687,Operations,1,0.2167,Low
+E1688,Sales,0,0.2161,Low
+E1689,Engineering,0,0.0992,Low
+E1690,Operations,0,0.0998,Low
+E1691,Customer Support,0,0.1061,Low
+E1692,Operations,0,0.6354,Medium
+E1693,Sales,0,0.3523,Low
+E1694,Customer Support,0,0.7269,Medium
+E1695,Engineering,0,0.1612,Low
+E1696,Engineering,0,0.1001,Low
+E1697,Operations,0,0.3242,Low
+E1698,Finance,1,0.8867,High
+E1699,Sales,0,0.0858,Low
+E1700,Engineering,0,0.7572,Medium
+E1701,Operations,0,0.2918,Low
+E1702,Customer Support,0,0.7646,Medium
+E1703,Operations,0,0.1645,Low
+E1704,Sales,0,0.1759,Low
+E1705,Customer Support,1,0.898,High
+E1706,Engineering,0,0.7768,Medium
+E1707,Sales,0,0.1726,Low
+E1708,Customer Support,0,0.7583,Medium
+E1709,Sales,0,0.1086,Low
+E1710,Sales,0,0.1549,Low
+E1711,HR,0,0.3821,Low
+E1712,Engineering,0,0.2705,Low
+E1713,Engineering,0,0.2174,Low
+E1714,Customer Support,0,0.4914,Low
+E1715,Operations,0,0.0819,Low
+E1716,Customer Support,0,0.1536,Low
+E1717,Engineering,0,0.1326,Low
+E1718,Engineering,0,0.0549,Low
+E1719,Sales,1,0.7432,Medium
+E1720,HR,0,0.0694,Low
+E1721,Engineering,1,0.8852,High
+E1722,Customer Support,0,0.1062,Low
+E1723,Sales,1,0.8154,High
+E1724,Operations,0,0.6721,Medium
+E1725,Sales,0,0.115,Low
+E1726,Sales,0,0.7198,Medium
+E1727,HR,1,0.8887,High
+E1728,Operations,0,0.1315,Low
+E1729,Operations,1,0.6378,Medium
+E1730,Customer Support,0,0.7801,Medium
+E1731,Customer Support,0,0.0954,Low
+E1732,Engineering,0,0.2366,Low
+E1733,Engineering,0,0.2023,Low
+E1734,Engineering,0,0.1248,Low
+E1735,Sales,0,0.7502,Medium
+E1736,Operations,0,0.1756,Low
+E1737,Customer Support,0,0.1423,Low
+E1738,Finance,0,0.0744,Low
+E1739,Sales,0,0.7234,Medium
+E1740,Customer Support,0,0.6985,Medium
+E1741,Sales,0,0.2,Low
+E1742,Finance,0,0.1571,Low
+E1743,Finance,0,0.0558,Low
+E1744,Sales,0,0.0804,Low
+E1745,Operations,0,0.128,Low
+E1746,Finance,0,0.779,Medium
+E1747,HR,0,0.163,Low
+E1748,Operations,0,0.3785,Low
+E1749,Operations,0,0.3474,Low
+E1750,Sales,0,0.2367,Low
+E1751,HR,0,0.1247,Low
+E1752,Engineering,1,0.9282,High
+E1753,HR,0,0.2523,Low
+E1754,Sales,0,0.1179,Low
+E1755,Operations,0,0.0686,Low
+E1756,Engineering,0,0.2198,Low
+E1757,Engineering,1,0.9188,High
+E1758,Engineering,1,0.7959,Medium
+E1759,Customer Support,0,0.3154,Low
+E1760,Finance,0,0.1823,Low
+E1761,Operations,0,0.1342,Low
+E1762,Sales,0,0.1916,Low
+E1763,HR,0,0.6887,Medium
+E1764,Customer Support,0,0.8124,High
+E1765,Engineering,0,0.1436,Low
+E1766,Engineering,1,0.8669,High
+E1767,Sales,0,0.3247,Low
+E1768,Engineering,1,0.8753,High
+E1769,Finance,0,0.142,Low
+E1770,HR,0,0.4164,Low
+E1771,Engineering,0,0.4344,Low
+E1772,Sales,0,0.1916,Low
+E1773,Engineering,1,0.7954,Medium
+E1774,Engineering,0,0.0899,Low
+E1775,Operations,0,0.3071,Low
+E1776,Finance,0,0.1136,Low
+E1777,Operations,0,0.2897,Low
+E1778,Customer Support,0,0.2438,Low
+E1779,Operations,0,0.1492,Low
+E1780,Engineering,0,0.0982,Low
+E1781,Customer Support,0,0.2778,Low
+E1782,Finance,0,0.3259,Low
+E1783,Operations,0,0.0855,Low
+E1784,Engineering,0,0.0913,Low
+E1785,Customer Support,0,0.425,Low
+E1786,Finance,0,0.1425,Low
+E1787,Operations,0,0.1672,Low
+E1788,Finance,1,0.3516,Low
+E1789,Customer Support,1,0.7041,Medium
+E1790,Sales,0,0.0986,Low
+E1791,HR,0,0.2731,Low
+E1792,Customer Support,0,0.1583,Low
+E1793,Finance,0,0.195,Low
+E1794,Engineering,0,0.0855,Low
+E1795,Finance,0,0.188,Low
+E1796,Finance,0,0.0988,Low
+E1797,Finance,0,0.1749,Low
+E1798,Finance,0,0.1221,Low
+E1799,Customer Support,0,0.6828,Medium
+E1800,Sales,0,0.7305,Medium
+E1801,Customer Support,1,0.845,High
+E1802,Customer Support,0,0.2569,Low
+E1803,Finance,0,0.0793,Low
+E1804,HR,0,0.2495,Low
+E1805,Sales,0,0.6383,Medium
+E1806,Customer Support,0,0.6252,Medium
+E1807,Sales,0,0.1936,Low
+E1808,Customer Support,0,0.0884,Low
+E1809,Engineering,0,0.1164,Low
+E1810,HR,0,0.1948,Low
+E1811,Sales,0,0.8188,High
+E1812,Finance,0,0.3078,Low
+E1813,Customer Support,0,0.2056,Low
+E1814,Operations,0,0.2162,Low
+E1815,Sales,0,0.7218,Medium
+E1816,HR,0,0.4092,Low
+E1817,Finance,0,0.0855,Low
+E1818,Finance,0,0.2031,Low
+E1819,Engineering,1,0.7749,Medium
+E1820,Operations,0,0.1087,Low
+E1821,Finance,1,0.6384,Medium
+E1822,Customer Support,0,0.1727,Low
+E1823,Engineering,0,0.8382,High
+E1824,Sales,0,0.1978,Low
+E1825,Operations,1,0.2003,Low
+E1826,Sales,1,0.7534,Medium
+E1827,Customer Support,1,0.8628,High
+E1828,Sales,1,0.3444,Low
+E1829,Customer Support,0,0.3531,Low
+E1830,Sales,0,0.1348,Low
+E1831,Sales,0,0.1068,Low
+E1832,Sales,1,0.8021,Medium
+E1833,Engineering,0,0.1084,Low
+E1834,Operations,0,0.1166,Low
+E1835,HR,0,0.4483,Low
+E1836,Operations,1,0.6638,Medium
+E1837,Engineering,1,0.4413,Low
+E1838,Operations,0,0.4569,Low
+E1839,Customer Support,0,0.0573,Low
+E1840,Finance,0,0.1688,Low
+E1841,Sales,0,0.0707,Low
+E1842,Sales,0,0.662,Medium
+E1843,Operations,1,0.7843,Medium
+E1844,Sales,0,0.1375,Low
+E1845,Engineering,1,0.3528,Low
+E1846,Operations,0,0.133,Low
+E1847,Operations,0,0.111,Low
+E1848,HR,0,0.7671,Medium
+E1849,Sales,0,0.2326,Low
+E1850,Sales,0,0.2901,Low
+E1851,Engineering,0,0.0667,Low
+E1852,Engineering,0,0.7555,Medium
+E1853,Operations,0,0.1215,Low
+E1854,Sales,1,0.8925,High
+E1855,Sales,0,0.1043,Low
+E1856,HR,0,0.0884,Low
+E1857,Customer Support,0,0.0817,Low
+E1858,Customer Support,1,0.7092,Medium
+E1859,Operations,1,0.8165,High
+E1860,Customer Support,0,0.2183,Low
+E1861,Engineering,0,0.0826,Low
+E1862,Customer Support,0,0.2968,Low
+E1863,Sales,0,0.4579,Low
+E1864,HR,0,0.1952,Low
+E1865,HR,0,0.1294,Low
+E1866,Operations,0,0.1536,Low
+E1867,Engineering,0,0.1234,Low
+E1868,Sales,0,0.1333,Low
+E1869,Sales,0,0.2042,Low
+E1870,HR,1,0.2762,Low
+E1871,HR,0,0.2441,Low
+E1872,Engineering,0,0.1437,Low
+E1873,Engineering,0,0.1764,Low
+E1874,Sales,1,0.7394,Medium
+E1875,Sales,1,0.8477,High
+E1876,HR,0,0.7475,Medium
+E1877,Sales,1,0.8221,High
+E1878,Finance,0,0.6608,Medium
+E1879,Operations,0,0.2051,Low
+E1880,Customer Support,1,0.7485,Medium
+E1881,Engineering,0,0.33,Low
+E1882,Sales,0,0.1522,Low
+E1883,Engineering,0,0.043,Low
+E1884,Sales,0,0.3719,Low
+E1885,Engineering,0,0.0983,Low
+E1886,Customer Support,1,0.8868,High
+E1887,Operations,0,0.1123,Low
+E1888,Finance,0,0.1684,Low
+E1889,Engineering,0,0.1004,Low
+E1890,Engineering,0,0.8308,High
+E1891,Engineering,0,0.1616,Low
+E1892,Finance,0,0.1674,Low
+E1893,Operations,1,0.2753,Low
+E1894,Engineering,0,0.1827,Low
+E1895,Customer Support,0,0.213,Low
+E1896,Finance,1,0.8536,High
+E1897,Sales,0,0.1225,Low
+E1898,Engineering,0,0.1737,Low
+E1899,Finance,0,0.0703,Low
+E1900,Engineering,1,0.8474,High
+E1901,Engineering,0,0.18,Low
+E1902,Engineering,0,0.1385,Low
+E1903,Sales,0,0.8622,High
+E1904,Finance,0,0.2506,Low
+E1905,Customer Support,0,0.0909,Low
+E1906,Customer Support,0,0.338,Low
+E1907,Sales,0,0.1195,Low
+E1908,Customer Support,0,0.2115,Low
+E1909,Operations,0,0.0975,Low
+E1910,Sales,0,0.3129,Low
+E1911,Sales,1,0.8892,High
+E1912,Engineering,0,0.2407,Low
+E1913,Customer Support,0,0.3063,Low
+E1914,Sales,1,0.9329,High
+E1915,Sales,0,0.1931,Low
+E1916,Sales,0,0.7126,Medium
+E1917,Finance,0,0.2134,Low
+E1918,Engineering,1,0.8538,High
+E1919,Operations,0,0.0976,Low
+E1920,Engineering,0,0.1198,Low
+E1921,Operations,0,0.2344,Low
+E1922,Sales,0,0.7769,Medium
+E1923,Engineering,0,0.8676,High
+E1924,Engineering,0,0.2603,Low
+E1925,Sales,0,0.7977,Medium
+E1926,Engineering,0,0.2134,Low
+E1927,Engineering,0,0.1595,Low
+E1928,Operations,0,0.2096,Low
+E1929,Engineering,0,0.1976,Low
+E1930,Operations,1,0.7399,Medium
+E1931,Operations,0,0.1331,Low
+E1932,Sales,0,0.8763,High
+E1933,Customer Support,0,0.135,Low
+E1934,Engineering,0,0.0961,Low
+E1935,Operations,0,0.2369,Low
+E1936,HR,0,0.2788,Low
+E1937,HR,1,0.645,Medium
+E1938,Customer Support,1,0.7873,Medium
+E1939,Sales,1,0.8095,Medium
+E1940,Operations,0,0.7743,Medium
+E1941,Customer Support,0,0.118,Low
+E1942,Customer Support,0,0.7455,Medium
+E1943,Operations,0,0.258,Low
+E1944,Sales,0,0.241,Low
+E1945,Operations,0,0.7627,Medium
+E1946,Operations,0,0.3057,Low
+E1947,Finance,1,0.781,Medium
+E1948,Finance,0,0.2041,Low
+E1949,Operations,0,0.164,Low
+E1950,Sales,0,0.8055,Medium
+E1951,Engineering,1,0.5319,Medium
+E1952,Sales,0,0.3151,Low
+E1953,Sales,1,0.8831,High
+E1954,Customer Support,0,0.1058,Low
+E1955,Customer Support,1,0.7559,Medium
+E1956,Operations,0,0.1579,Low
+E1957,Finance,0,0.2369,Low
+E1958,Sales,0,0.0578,Low
+E1959,Engineering,0,0.6889,Medium
+E1960,HR,0,0.1289,Low
+E1961,Engineering,0,0.0493,Low
+E1962,Sales,1,0.759,Medium
+E1963,Finance,0,0.5065,Low
+E1964,Sales,0,0.5345,Medium
+E1965,Engineering,0,0.1211,Low
+E1966,Engineering,0,0.0971,Low
+E1967,Operations,0,0.1126,Low
+E1968,Operations,0,0.0957,Low
+E1969,Finance,0,0.0786,Low
+E1970,Finance,0,0.0724,Low
+E1971,Customer Support,0,0.7828,Medium
+E1972,Operations,0,0.6268,Medium
+E1973,Finance,0,0.2913,Low
+E1974,Operations,0,0.4112,Low
+E1975,Operations,0,0.1089,Low
+E1976,Sales,0,0.8523,High
+E1977,Engineering,0,0.6276,Medium
+E1978,Customer Support,0,0.8691,High
+E1979,Customer Support,0,0.1077,Low
+E1980,Finance,0,0.1935,Low
+E1981,Customer Support,0,0.7754,Medium
+E1982,Finance,0,0.1789,Low
+E1983,Finance,0,0.0697,Low
+E1984,Operations,0,0.8235,High
+E1985,Customer Support,0,0.3046,Low
+E1986,Sales,0,0.6153,Medium
+E1987,Engineering,0,0.0565,Low
+E1988,Engineering,1,0.7678,Medium
+E1989,Sales,0,0.1276,Low
+E1990,Engineering,0,0.1861,Low
+E1991,HR,0,0.16,Low
+E1992,Customer Support,0,0.3422,Low
+E1993,Customer Support,0,0.6881,Medium
+E1994,Customer Support,0,0.0867,Low
+E1995,HR,0,0.7893,Medium
+E1996,Finance,0,0.1458,Low
+E1997,Operations,0,0.4043,Low
+E1998,Operations,0,0.1146,Low
+E1999,Customer Support,1,0.7286,Medium
+E2000,Sales,1,0.7946,Medium
+E2001,Engineering,0,0.1155,Low
+E2002,Operations,0,0.2057,Low
+E2003,Customer Support,0,0.0871,Low
+E2004,Operations,1,0.8564,High
+E2005,Engineering,1,0.8164,High
+E2006,Operations,0,0.1435,Low
+E2007,Engineering,0,0.0703,Low
+E2008,Engineering,1,0.6076,Medium
+E2009,Sales,0,0.6009,Medium
+E2010,Engineering,0,0.1533,Low
+E2011,Engineering,0,0.0453,Low
+E2012,Operations,0,0.0788,Low
+E2013,Operations,0,0.0944,Low
+E2014,Customer Support,0,0.6983,Medium
+E2015,Operations,0,0.5726,Medium
+E2016,Customer Support,0,0.072,Low
+E2017,Operations,0,0.1179,Low
+E2018,Engineering,0,0.2631,Low
+E2019,Sales,1,0.7792,Medium
+E2020,Operations,1,0.8016,Medium
+E2021,Finance,1,0.7933,Medium
+E2022,Engineering,0,0.1932,Low
+E2023,Operations,0,0.3145,Low
+E2024,Finance,0,0.0686,Low
+E2025,Sales,1,0.1117,Low
+E2026,Sales,0,0.2593,Low
+E2027,Customer Support,0,0.0763,Low
+E2028,Customer Support,0,0.0551,Low
+E2029,Engineering,0,0.1625,Low
+E2030,Engineering,0,0.5886,Medium
+E2031,Operations,0,0.099,Low
+E2032,Customer Support,0,0.1234,Low
+E2033,Engineering,0,0.6987,Medium
+E2034,Engineering,1,0.7824,Medium
+E2035,Customer Support,0,0.2381,Low
+E2036,HR,0,0.085,Low
+E2037,Operations,0,0.2123,Low
+E2038,Sales,0,0.6557,Medium
+E2039,HR,0,0.1372,Low
+E2040,Finance,0,0.4279,Low
+E2041,Engineering,1,0.8188,High
+E2042,Finance,0,0.7463,Medium
+E2043,Sales,0,0.1726,Low
+E2044,Engineering,0,0.2322,Low
+E2045,Operations,1,0.8525,High
+E2046,Customer Support,1,0.755,Medium
+E2047,Operations,0,0.102,Low
+E2048,Operations,0,0.1263,Low
+E2049,Customer Support,1,0.7758,Medium
+E2050,Operations,0,0.1224,Low
+E2051,Customer Support,0,0.7864,Medium
+E2052,Engineering,0,0.2203,Low
+E2053,Customer Support,0,0.7071,Medium
+E2054,Operations,0,0.0976,Low
+E2055,Sales,0,0.2109,Low
+E2056,Operations,1,0.6285,Medium
+E2057,Engineering,0,0.0661,Low
+E2058,HR,0,0.2147,Low
+E2059,Engineering,1,0.3,Low
+E2060,Sales,1,0.9354,High
+E2061,Customer Support,0,0.1047,Low
+E2062,Engineering,0,0.0819,Low
+E2063,Customer Support,0,0.2263,Low
+E2064,Operations,0,0.2494,Low
+E2065,Engineering,0,0.1696,Low
+E2066,Sales,0,0.8626,High
+E2067,Customer Support,0,0.9131,High
+E2068,Sales,0,0.1867,Low
+E2069,Sales,1,0.8538,High
+E2070,Sales,0,0.1398,Low
+E2071,Engineering,0,0.0676,Low
+E2072,Engineering,0,0.7451,Medium
+E2073,Finance,0,0.1245,Low
+E2074,HR,0,0.0807,Low
+E2075,Sales,0,0.5582,Medium
+E2076,Finance,0,0.3295,Low
+E2077,Operations,0,0.1746,Low
+E2078,Finance,0,0.257,Low
+E2079,Operations,0,0.6944,Medium
+E2080,Customer Support,0,0.1437,Low
+E2081,Finance,1,0.7987,Medium
+E2082,Finance,0,0.2209,Low
+E2083,Engineering,0,0.7584,Medium
+E2084,Finance,0,0.8129,High
+E2085,Sales,0,0.9073,High
+E2086,Engineering,0,0.1303,Low
+E2087,Finance,0,0.1203,Low
+E2088,Customer Support,0,0.8035,Medium
+E2089,Engineering,0,0.103,Low
+E2090,Engineering,0,0.111,Low
+E2091,Finance,0,0.192,Low
+E2092,Sales,1,0.7762,Medium
+E2093,Sales,0,0.2426,Low
+E2094,Customer Support,0,0.2172,Low
+E2095,Sales,0,0.8278,High
+E2096,Engineering,0,0.0629,Low
+E2097,Engineering,0,0.7254,Medium
+E2098,Sales,0,0.1963,Low
+E2099,Sales,0,0.164,Low
+E2100,Engineering,0,0.2964,Low
+E2101,Sales,0,0.4628,Low
+E2102,Operations,0,0.1295,Low
+E2103,Finance,1,0.3423,Low
+E2104,Customer Support,0,0.6638,Medium
+E2105,Sales,0,0.3466,Low
+E2106,Engineering,1,0.7694,Medium
+E2107,Customer Support,0,0.3043,Low
+E2108,Finance,0,0.166,Low
+E2109,Customer Support,0,0.2092,Low
+E2110,Sales,1,0.8626,High
+E2111,Finance,0,0.095,Low
+E2112,Customer Support,0,0.3282,Low
+E2113,Engineering,0,0.1902,Low
+E2114,Sales,0,0.7935,Medium
+E2115,Sales,0,0.1253,Low
+E2116,Customer Support,1,0.7621,Medium
+E2117,Customer Support,0,0.708,Medium
+E2118,Operations,0,0.4582,Low
+E2119,Finance,0,0.2224,Low
+E2120,Engineering,0,0.2223,Low
+E2121,Operations,1,0.8339,High
+E2122,Finance,0,0.1661,Low
+E2123,Engineering,0,0.2901,Low
+E2124,Customer Support,0,0.1849,Low
+E2125,Sales,0,0.1818,Low
+E2126,Customer Support,0,0.105,Low
+E2127,Engineering,0,0.2803,Low
+E2128,Engineering,0,0.2984,Low
+E2129,Customer Support,1,0.8155,High
+E2130,Customer Support,0,0.2597,Low
+E2131,Customer Support,1,0.7982,Medium
+E2132,Engineering,0,0.0964,Low
+E2133,Sales,0,0.702,Medium
+E2134,Finance,0,0.8474,High
+E2135,Sales,0,0.1344,Low
+E2136,Engineering,0,0.7154,Medium
+E2137,Operations,0,0.3525,Low
+E2138,Customer Support,0,0.2772,Low
+E2139,Customer Support,0,0.7764,Medium
+E2140,Sales,1,0.8739,High
+E2141,Customer Support,0,0.1187,Low
+E2142,Sales,0,0.1644,Low
+E2143,Customer Support,0,0.1461,Low
+E2144,Engineering,0,0.134,Low
+E2145,Engineering,0,0.2679,Low
+E2146,Finance,1,0.8071,Medium
+E2147,Engineering,0,0.6793,Medium
+E2148,Customer Support,1,0.5235,Medium
+E2149,Engineering,0,0.6313,Medium
+E2150,Engineering,0,0.1339,Low
+E2151,Customer Support,0,0.4544,Low
+E2152,Engineering,0,0.1269,Low
+E2153,Customer Support,0,0.6004,Medium
+E2154,Customer Support,0,0.2736,Low
+E2155,Operations,0,0.5168,Medium
+E2156,Engineering,0,0.1541,Low
+E2157,HR,1,0.8491,High
+E2158,HR,0,0.2372,Low
+E2159,Operations,0,0.3335,Low
+E2160,Sales,1,0.6803,Medium
+E2161,Sales,0,0.88,High
+E2162,Customer Support,0,0.0873,Low
+E2163,HR,0,0.1937,Low
+E2164,Sales,0,0.0893,Low
+E2165,Customer Support,0,0.4725,Low
+E2166,Operations,0,0.1315,Low
+E2167,Operations,0,0.0992,Low
+E2168,Finance,0,0.0957,Low
+E2169,Engineering,0,0.8117,High
+E2170,Customer Support,0,0.0545,Low
+E2171,Operations,0,0.0605,Low
+E2172,Operations,0,0.1583,Low
+E2173,Sales,1,0.6948,Medium
+E2174,Customer Support,0,0.0854,Low
+E2175,Customer Support,0,0.5804,Medium
+E2176,Sales,1,0.1688,Low
+E2177,Engineering,0,0.14,Low
+E2178,Sales,0,0.8351,High
+E2179,Operations,0,0.1551,Low
+E2180,Finance,0,0.0842,Low
+E2181,HR,0,0.2438,Low
+E2182,Customer Support,0,0.7312,Medium
+E2183,Operations,0,0.038,Low
+E2184,Operations,0,0.2406,Low
+E2185,Finance,0,0.4015,Low
+E2186,Operations,0,0.1,Low
+E2187,Customer Support,0,0.34,Low
+E2188,Operations,0,0.7245,Medium
+E2189,Customer Support,0,0.2969,Low
+E2190,Finance,0,0.1191,Low
+E2191,Engineering,1,0.8956,High
+E2192,Customer Support,1,0.3566,Low
+E2193,Sales,0,0.7571,Medium
+E2194,Customer Support,0,0.1483,Low
+E2195,Operations,0,0.1547,Low
+E2196,Finance,0,0.1408,Low
+E2197,Customer Support,0,0.1792,Low
+E2198,Operations,0,0.1361,Low
+E2199,Customer Support,0,0.2588,Low
+E2200,Operations,0,0.4034,Low
+E2201,Engineering,0,0.3605,Low
+E2202,Engineering,0,0.8113,Medium
+E2203,Sales,0,0.3729,Low
+E2204,Sales,1,0.9029,High
+E2205,Sales,0,0.8476,High
+E2206,Customer Support,0,0.7858,Medium
+E2207,Finance,0,0.1149,Low
+E2208,Sales,1,0.7097,Medium
+E2209,Sales,0,0.1361,Low
+E2210,Customer Support,1,0.7676,Medium
+E2211,Customer Support,0,0.1141,Low
+E2212,Sales,0,0.0558,Low
+E2213,Engineering,1,0.6776,Medium
+E2214,Engineering,0,0.189,Low
+E2215,Customer Support,0,0.2435,Low
+E2216,Operations,0,0.1257,Low
+E2217,Finance,0,0.0951,Low
+E2218,Sales,0,0.2356,Low
+E2219,Finance,0,0.1219,Low
+E2220,HR,1,0.8212,High
+E2221,Finance,1,0.1069,Low
+E2222,Customer Support,0,0.8117,Medium
+E2223,Engineering,0,0.7954,Medium
+E2224,Customer Support,1,0.837,High
+E2225,Operations,1,0.9098,High
+E2226,Sales,0,0.4837,Low
+E2227,Finance,0,0.1373,Low
+E2228,Customer Support,0,0.3251,Low
+E2229,HR,0,0.1984,Low
+E2230,Sales,0,0.7215,Medium
+E2231,Customer Support,1,0.7743,Medium
+E2232,Customer Support,0,0.3245,Low
+E2233,Operations,0,0.0762,Low
+E2234,Engineering,0,0.196,Low
+E2235,Engineering,0,0.7791,Medium
+E2236,HR,0,0.1808,Low
+E2237,Sales,1,0.8493,High
+E2238,Engineering,0,0.1295,Low
+E2239,Customer Support,0,0.279,Low
+E2240,Finance,1,0.8676,High
+E2241,Customer Support,0,0.4667,Low
+E2242,Sales,0,0.2125,Low
+E2243,Sales,0,0.3458,Low
+E2244,Engineering,0,0.0615,Low
+E2245,Sales,0,0.0556,Low
+E2246,Finance,1,0.2429,Low
+E2247,Sales,0,0.6703,Medium
+E2248,Engineering,0,0.1507,Low
+E2249,Finance,0,0.0663,Low
+E2250,Finance,0,0.1356,Low
+E2251,Finance,0,0.0825,Low
+E2252,Finance,0,0.0944,Low
+E2253,Finance,0,0.1627,Low
+E2254,Customer Support,1,0.4634,Low
+E2255,Operations,0,0.1112,Low
+E2256,Sales,0,0.3805,Low
+E2257,Sales,0,0.8539,High
+E2258,HR,0,0.1497,Low
+E2259,Operations,1,0.8672,High
+E2260,Engineering,0,0.2045,Low
+E2261,Sales,1,0.2261,Low
+E2262,Engineering,0,0.1801,Low
+E2263,Sales,0,0.1338,Low
+E2264,Engineering,0,0.262,Low
+E2265,Engineering,0,0.351,Low
+E2266,Finance,0,0.3245,Low
+E2267,Customer Support,0,0.0743,Low
+E2268,Operations,0,0.377,Low
+E2269,Operations,0,0.1151,Low
+E2270,HR,0,0.2668,Low
+E2271,Customer Support,0,0.2671,Low
+E2272,Operations,0,0.1947,Low
+E2273,Customer Support,0,0.2239,Low
+E2274,Finance,0,0.3345,Low
+E2275,Engineering,0,0.0891,Low
+E2276,Engineering,0,0.0874,Low
+E2277,Engineering,0,0.2061,Low
+E2278,Customer Support,0,0.2959,Low
+E2279,Customer Support,0,0.3056,Low
+E2280,Operations,0,0.1332,Low
+E2281,Operations,0,0.1358,Low
+E2282,Customer Support,0,0.1424,Low
+E2283,Operations,0,0.7651,Medium
+E2284,Operations,0,0.1642,Low
+E2285,Customer Support,1,0.7583,Medium
+E2286,Customer Support,0,0.1662,Low
+E2287,Finance,0,0.7821,Medium
+E2288,Operations,0,0.1709,Low
+E2289,Customer Support,0,0.2059,Low
+E2290,Operations,0,0.1171,Low
+E2291,Operations,0,0.352,Low
+E2292,Operations,0,0.3662,Low
+E2293,Operations,1,0.7882,Medium
+E2294,Engineering,0,0.1113,Low
+E2295,Customer Support,0,0.0859,Low
+E2296,Sales,1,0.7609,Medium
+E2297,Customer Support,0,0.5067,Medium
+E2298,Engineering,0,0.1507,Low
+E2299,Customer Support,1,0.252,Low
+E2300,Finance,0,0.1807,Low
+E2301,Sales,0,0.2069,Low
+E2302,Finance,0,0.1191,Low
+E2303,Customer Support,1,0.2948,Low
+E2304,Finance,1,0.7359,Medium
+E2305,Customer Support,0,0.7601,Medium
+E2306,Customer Support,0,0.1035,Low
+E2307,Sales,0,0.1429,Low
+E2308,Engineering,0,0.1646,Low
+E2309,Customer Support,1,0.7607,Medium
+E2310,Engineering,0,0.0815,Low
+E2311,Engineering,0,0.0843,Low
+E2312,HR,0,0.217,Low
+E2313,Engineering,0,0.1817,Low
+E2314,Customer Support,0,0.4769,Low
+E2315,Customer Support,0,0.7244,Medium
+E2316,Engineering,0,0.2892,Low
+E2317,Finance,1,0.8095,Medium
+E2318,Operations,0,0.6613,Medium
+E2319,Operations,0,0.7969,Medium
+E2320,Engineering,0,0.1733,Low
+E2321,Operations,0,0.2044,Low
+E2322,Operations,0,0.8934,High
+E2323,Sales,1,0.8561,High
+E2324,Customer Support,1,0.7399,Medium
+E2325,Operations,0,0.0714,Low
+E2326,Engineering,1,0.8436,High
+E2327,Sales,0,0.361,Low
+E2328,Customer Support,0,0.11,Low
+E2329,Engineering,0,0.5014,Low
+E2330,Engineering,1,0.7007,Medium
+E2331,Operations,0,0.1194,Low
+E2332,Sales,0,0.0788,Low
+E2333,Operations,0,0.3284,Low
+E2334,Sales,0,0.204,Low
+E2335,Operations,0,0.1643,Low
+E2336,Finance,0,0.1934,Low
+E2337,Operations,0,0.1328,Low
+E2338,Sales,1,0.5334,Medium
+E2339,Engineering,0,0.2282,Low
+E2340,Engineering,0,0.8765,High
+E2341,Finance,0,0.369,Low
+E2342,Customer Support,0,0.7589,Medium
+E2343,HR,0,0.1646,Low
+E2344,Finance,0,0.1623,Low
+E2345,Sales,0,0.1394,Low
+E2346,Sales,0,0.3356,Low
+E2347,Customer Support,0,0.3107,Low
+E2348,Customer Support,0,0.1588,Low
+E2349,Operations,0,0.6873,Medium
+E2350,Sales,0,0.8412,High
+E2351,Sales,0,0.3472,Low
+E2352,Sales,0,0.3274,Low
+E2353,Finance,1,0.8846,High
+E2354,Customer Support,0,0.1339,Low
+E2355,Engineering,0,0.0876,Low
+E2356,Sales,0,0.809,Medium
+E2357,Operations,0,0.2057,Low
+E2358,Customer Support,0,0.0664,Low
+E2359,Engineering,0,0.168,Low
+E2360,Customer Support,1,0.844,High
+E2361,HR,0,0.0754,Low
+E2362,Customer Support,0,0.0361,Low
+E2363,Engineering,0,0.1535,Low
+E2364,Engineering,0,0.3071,Low
+E2365,Operations,0,0.1934,Low
+E2366,Operations,0,0.5928,Medium
+E2367,Operations,0,0.0636,Low
+E2368,Finance,0,0.0635,Low
+E2369,Operations,0,0.0963,Low
+E2370,Customer Support,0,0.2115,Low
+E2371,Finance,1,0.8388,High
+E2372,Customer Support,0,0.291,Low
+E2373,Operations,0,0.2607,Low
+E2374,Operations,0,0.2832,Low
+E2375,Engineering,0,0.176,Low
+E2376,Sales,0,0.0526,Low
+E2377,Finance,0,0.2344,Low
+E2378,Engineering,0,0.3588,Low
+E2379,Operations,0,0.2739,Low
+E2380,Engineering,0,0.5993,Medium
+E2381,Customer Support,0,0.1963,Low
+E2382,Customer Support,0,0.3401,Low
+E2383,Operations,0,0.3074,Low
+E2384,Sales,1,0.7492,Medium
+E2385,Operations,0,0.1125,Low
+E2386,Finance,0,0.1692,Low
+E2387,Finance,0,0.0534,Low
+E2388,Engineering,0,0.1783,Low
+E2389,Sales,0,0.6436,Medium
+E2390,HR,1,0.1997,Low
+E2391,Customer Support,0,0.124,Low
+E2392,Engineering,0,0.0808,Low
+E2393,Engineering,0,0.1388,Low
+E2394,Finance,0,0.2181,Low
+E2395,Finance,0,0.2246,Low
+E2396,Operations,1,0.8901,High
+E2397,Operations,0,0.3339,Low
+E2398,Customer Support,0,0.2102,Low
+E2399,Customer Support,0,0.6702,Medium
+E2400,Finance,0,0.1801,Low
+E2401,Sales,0,0.1682,Low
+E2402,Sales,0,0.2683,Low
+E2403,Customer Support,0,0.1648,Low
+E2404,Customer Support,0,0.1953,Low
+E2405,Operations,0,0.6714,Medium
+E2406,Engineering,0,0.3101,Low
+E2407,Engineering,1,0.9214,High
+E2408,HR,0,0.3328,Low
+E2409,Finance,0,0.1097,Low
+E2410,Sales,0,0.2525,Low
+E2411,HR,0,0.439,Low
+E2412,Finance,0,0.1276,Low
+E2413,Customer Support,0,0.3179,Low
+E2414,Finance,0,0.1874,Low
+E2415,HR,0,0.2115,Low
+E2416,Operations,0,0.2122,Low
+E2417,Sales,0,0.0899,Low
+E2418,HR,1,0.3654,Low
+E2419,Engineering,0,0.2461,Low
+E2420,Sales,1,0.688,Medium
+E2421,Sales,0,0.0901,Low
+E2422,Sales,0,0.2432,Low
+E2423,Customer Support,0,0.2367,Low
+E2424,Engineering,0,0.071,Low
+E2425,Engineering,0,0.2429,Low
+E2426,Operations,0,0.184,Low
+E2427,Sales,0,0.0914,Low
+E2428,Customer Support,1,0.6754,Medium
+E2429,Engineering,0,0.1972,Low
+E2430,Finance,1,0.1231,Low
+E2431,Customer Support,0,0.2294,Low
+E2432,Customer Support,0,0.3294,Low
+E2433,Sales,0,0.646,Medium
+E2434,Customer Support,0,0.8333,High
+E2435,Customer Support,1,0.8593,High
+E2436,Finance,0,0.2277,Low
+E2437,Customer Support,0,0.2019,Low
+E2438,Engineering,0,0.0537,Low
+E2439,Engineering,1,0.1856,Low
+E2440,Sales,1,0.7659,Medium
+E2441,Customer Support,0,0.1287,Low
+E2442,Operations,0,0.4699,Low
+E2443,Operations,0,0.1511,Low
+E2444,Finance,0,0.1033,Low
+E2445,Customer Support,0,0.196,Low
+E2446,Sales,0,0.825,High
+E2447,Sales,0,0.6176,Medium
+E2448,Sales,1,0.8713,High
+E2449,Sales,0,0.0611,Low
+E2450,HR,0,0.778,Medium
+E2451,Operations,0,0.7769,Medium
+E2452,Engineering,0,0.3858,Low
+E2453,Engineering,0,0.2797,Low
+E2454,Customer Support,0,0.787,Medium
+E2455,Sales,0,0.707,Medium
+E2456,Finance,1,0.8309,High
+E2457,HR,1,0.2039,Low
+E2458,Customer Support,1,0.8387,High
+E2459,Operations,0,0.2377,Low
+E2460,Operations,0,0.1611,Low
+E2461,Customer Support,0,0.2313,Low
+E2462,Customer Support,0,0.1938,Low
+E2463,Operations,0,0.2291,Low
+E2464,HR,0,0.716,Medium
+E2465,Sales,0,0.2499,Low
+E2466,Finance,0,0.3173,Low
+E2467,Customer Support,0,0.1498,Low
+E2468,Operations,1,0.7732,Medium
+E2469,Engineering,0,0.144,Low
+E2470,Engineering,0,0.1482,Low
+E2471,Customer Support,1,0.7496,Medium
+E2472,Operations,0,0.0786,Low
+E2473,Operations,0,0.7511,Medium
+E2474,HR,0,0.3372,Low
+E2475,Operations,1,0.2031,Low
+E2476,Engineering,0,0.0891,Low
+E2477,Customer Support,1,0.6568,Medium
+E2478,Operations,0,0.0931,Low
+E2479,Sales,0,0.1073,Low
+E2480,Finance,0,0.2893,Low
+E2481,Operations,1,0.859,High
+E2482,Operations,0,0.1187,Low
+E2483,Sales,0,0.688,Medium
+E2484,Customer Support,0,0.2142,Low
+E2485,Engineering,0,0.1587,Low
+E2486,HR,0,0.248,Low
+E2487,Operations,0,0.2361,Low
+E2488,Customer Support,0,0.3462,Low
+E2489,Engineering,1,0.8333,High
+E2490,Engineering,0,0.115,Low
+E2491,Sales,0,0.1568,Low
+E2492,Customer Support,0,0.1429,Low
+E2493,Finance,1,0.8239,High
+E2494,Engineering,0,0.1505,Low
+E2495,Finance,0,0.149,Low
+E2496,Engineering,0,0.1206,Low
+E2497,Customer Support,1,0.5911,Medium
+E2498,Operations,0,0.1085,Low
+E2499,Customer Support,0,0.7881,Medium

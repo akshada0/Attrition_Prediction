@@ -1,0 +1,18 @@
+,Decision Tree,Random Forest,XGBoost,Logistic Reg. |coef|,Mean
+satisfaction_score,0.573,0.213,0.187,0.195,0.292
+engagement_score,0.125,0.168,0.114,0.181,0.147
+work_life_balance,0.142,0.139,0.079,0.125,0.121
+overtime_hours_month,0.05,0.091,0.067,0.169,0.094
+absenteeism_days,0.0,0.094,0.053,0.103,0.063
+age,0.036,0.059,0.054,0.002,0.038
+tenure_years,0.025,0.059,0.049,0.012,0.036
+monthly_salary_k,0.025,0.042,0.037,0.036,0.035
+performance_rating,0.0,0.039,0.055,0.02,0.028
+promotions_last_5y,0.0,0.012,0.028,0.063,0.026
+department_HR,0.0,0.004,0.07,0.025,0.025
+training_hours,0.024,0.029,0.035,0.009,0.024
+years_since_promotion,0.0,0.041,0.037,0.017,0.024
+department_Engineering,0.0,0.003,0.036,0.017,0.014
+department_Finance,0.0,0.001,0.04,0.01,0.013
+department_Operations,0.0,0.002,0.036,0.008,0.011
+department_Sales,0.0,0.003,0.024,0.009,0.009

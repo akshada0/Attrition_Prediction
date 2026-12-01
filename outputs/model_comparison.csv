@@ -1,0 +1,7 @@
+,Baseline,Baseline,Baseline,Baseline,Baseline,Tuned,Tuned,Tuned,Tuned,Tuned
+,Accuracy,Precision,Recall,F1,ROC-AUC,Accuracy,Precision,Recall,F1,ROC-AUC
+Model,,,,,,,,,,
+Logistic Regression,0.83,0.5,0.882,0.638,0.923,0.843,0.523,0.882,0.657,0.931
+Decision Tree,0.843,0.55,0.431,0.484,0.68,0.753,0.398,0.882,0.549,0.882
+Random Forest,0.867,0.59,0.706,0.643,0.906,0.847,0.529,0.882,0.662,0.917
+XGBoost,0.85,0.556,0.588,0.571,0.874,0.83,0.5,0.843,0.628,0.903

@@ -1,0 +1,274 @@
+{
+  "n": 1500,
+  "attrition_rate": 0.17,
+  "best_model": "Logistic Regression",
+  "best_params": {
+    "C": 0.01
+  },
+  "params": {
+    "Logistic Regression": {
+      "C": 0.01
+    },
+    "Decision Tree": {
+      "criterion": "gini",
+      "max_depth": 6,
+      "min_samples_leaf": 20
+    },
+    "Random Forest": {
+      "n_estimators": 200,
+      "min_samples_leaf": 5,
+      "max_features": "sqrt",
+      "max_depth": 8
+    },
+    "XGBoost": {
+      "subsample": 0.85,
+      "n_estimators": 100,
+      "min_child_weight": 5,
+      "max_depth": 4,
+      "learning_rate": 0.05,
+      "colsample_bytree": 0.7
+    }
+  },
+  "threshold": 0.7,
+  "final_default": {
+    "Accuracy": 0.8433333333333334,
+    "Precision": 0.5232558139534884,
+    "Recall": 0.8823529411764706,
+    "F1": 0.656934306569343,
+    "ROC-AUC": 0.9307819513347507
+  },
+  "final_thr": {
+    "Accuracy": 0.9,
+    "Precision": 0.6909090909090909,
+    "Recall": 0.7450980392156863,
+    "F1": 0.7169811320754716,
+    "ROC-AUC": 0.9307819513347507
+  },
+  "reg_best": "Random Forest",
+  "reg_drivers": {
+    "overtime_hours_month": 0.212,
+    "engagement_score": 0.138,
+    "absenteeism_days": 0.085,
+    "tenure_years": 0.064,
+    "work_life_balance": 0.044,
+    "monthly_salary_k": 0.036,
+    "performance_rating": 0.011,
+    "promotions_last_5y": 0.01
+  },
+  "cost_benefit": {
+    "assumed_replacement_cost_months_salary": 6,
+    "assumed_retention_success_rate": 0.25,
+    "high_tier_employees": 150,
+    "high_tier_leavers": 100,
+    "avg_replacement_cost_k": 402.21,
+    "annual_cost_of_high_tier_attrition_k": 40221.0,
+    "estimated_annual_saving_k": 10055.25
+  },
+  "tier": [
+    {
+      "risk_tier": "High",
+      "employees": 150,
+      "actual_attrition": 0.667,
+      "avg_risk_score": 0.857,
+      "leavers": 100,
+      "lift_vs_average": 3.92
+    },
+    {
+      "risk_tier": "Medium",
+      "employees": 300,
+      "actual_attrition": 0.373,
+      "avg_risk_score": 0.717,
+      "leavers": 112,
+      "lift_vs_average": 2.19
+    },
+    {
+      "risk_tier": "Low",
+      "employees": 1050,
+      "actual_attrition": 0.041,
+      "avg_risk_score": 0.187,
+      "leavers": 43,
+      "lift_vs_average": 0.24
+    }
+  ],
+  "base": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.83,
+      "Precision": 0.5,
+      "Recall": 0.882,
+      "F1": 0.638,
+      "ROC-AUC": 0.923,
+      "CV ROC-AUC (mean)": 0.864,
+      "CV ROC-AUC (std)": 0.035,
+      "Train ROC-AUC": 0.883
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.843,
+      "Precision": 0.55,
+      "Recall": 0.431,
+      "F1": 0.484,
+      "ROC-AUC": 0.68,
+      "CV ROC-AUC (mean)": 0.623,
+      "CV ROC-AUC (std)": 0.036,
+      "Train ROC-AUC": 1.0
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.867,
+      "Precision": 0.59,
+      "Recall": 0.706,
+      "F1": 0.643,
+      "ROC-AUC": 0.906,
+      "CV ROC-AUC (mean)": 0.861,
+      "CV ROC-AUC (std)": 0.018,
+      "Train ROC-AUC": 1.0
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.85,
+      "Precision": 0.556,
+      "Recall": 0.588,
+      "F1": 0.571,
+      "ROC-AUC": 0.874,
+      "CV ROC-AUC (mean)": 0.85,
+      "CV ROC-AUC (std)": 0.015,
+      "Train ROC-AUC": 1.0
+    }
+  ],
+  "tuned": [
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.843,
+      "Precision": 0.523,
+      "Recall": 0.882,
+      "F1": 0.657,
+      "ROC-AUC": 0.931,
+      "CV ROC-AUC (mean)": 0.873,
+      "Train ROC-AUC": 0.882
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.753,
+      "Precision": 0.398,
+      "Recall": 0.882,
+      "F1": 0.549,
+      "ROC-AUC": 0.882,
+      "CV ROC-AUC (mean)": 0.835,
+      "Train ROC-AUC": 0.904
+    },
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.847,
+      "Precision": 0.529,
+      "Recall": 0.882,
+      "F1": 0.662,
+      "ROC-AUC": 0.917,
+      "CV ROC-AUC (mean)": 0.871,
+      "Train ROC-AUC": 0.967
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.83,
+      "Precision": 0.5,
+      "Recall": 0.843,
+      "F1": 0.628,
+      "ROC-AUC": 0.903,
+      "CV ROC-AUC (mean)": 0.871,
+      "Train ROC-AUC": 0.955
+    }
+  ],
+  "top_features": {
+    "satisfaction_score": 0.292,
+    "engagement_score": 0.147,
+    "work_life_balance": 0.121,
+    "overtime_hours_month": 0.094,
+    "absenteeism_days": 0.063,
+    "age": 0.038,
+    "tenure_years": 0.036,
+    "monthly_salary_k": 0.035
+  },
+  "top_perm": {
+    "satisfaction_score": 0.0333,
+    "engagement_score": 0.0296,
+    "overtime_hours_month": 0.0184,
+    "work_life_balance": 0.012,
+    "absenteeism_days": 0.0078,
+    "promotions_last_5y": 0.0047,
+    "monthly_salary_k": 0.0027,
+    "performance_rating": 0.0012
+  },
+  "reg": [
+    {
+      "Model": "Linear Regression",
+      "CV R2": 0.5,
+      "Test R2": 0.549,
+      "Test MAE": 0.487,
+      "Test RMSE": 0.607
+    },
+    {
+      "Model": "Random Forest",
+      "CV R2": 0.55,
+      "Test R2": 0.61,
+      "Test MAE": 0.466,
+      "Test RMSE": 0.565
+    },
+    {
+      "Model": "XGBoost",
+      "CV R2": 0.521,
+      "Test R2": 0.599,
+      "Test MAE": 0.467,
+      "Test RMSE": 0.572
+    }
+  ],
+  "dept": [
+    {
+      "department": "Sales",
+      "employees": 298,
+      "actual_attrition": 0.245,
+      "avg_risk": 0.474,
+      "high_risk": 51,
+      "high_risk_share": 0.171
+    },
+    {
+      "department": "Customer Support",
+      "employees": 295,
+      "actual_attrition": 0.197,
+      "avg_risk": 0.419,
+      "high_risk": 26,
+      "high_risk_share": 0.088
+    },
+    {
+      "department": "HR",
+      "employees": 82,
+      "actual_attrition": 0.159,
+      "avg_risk": 0.338,
+      "high_risk": 7,
+      "high_risk_share": 0.085
+    },
+    {
+      "department": "Operations",
+      "employees": 310,
+      "actual_attrition": 0.142,
+      "avg_risk": 0.32,
+      "high_risk": 26,
+      "high_risk_share": 0.084
+    },
+    {
+      "department": "Engineering",
+      "employees": 324,
+      "actual_attrition": 0.133,
+      "avg_risk": 0.299,
+      "high_risk": 26,
+      "high_risk_share": 0.08
+    },
+    {
+      "department": "Finance",
+      "employees": 191,
+      "actual_attrition": 0.126,
+      "avg_risk": 0.271,
+      "high_risk": 14,
+      "high_risk_share": 0.073
+    }
+  ]
+}

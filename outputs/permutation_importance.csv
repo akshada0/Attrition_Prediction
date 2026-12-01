@@ -1,0 +1,14 @@
+feature,AUC drop,std
+satisfaction_score,0.0333,0.0082
+engagement_score,0.0296,0.0065
+overtime_hours_month,0.0184,0.0076
+work_life_balance,0.012,0.005
+absenteeism_days,0.0078,0.0054
+promotions_last_5y,0.0047,0.0023
+monthly_salary_k,0.0027,0.0018
+performance_rating,0.0012,0.0009
+training_hours,0.0003,0.0006
+tenure_years,0.0001,0.0004
+age,0.0,0.0002
+years_since_promotion,-0.0008,0.0008
+department,-0.0012,0.0006

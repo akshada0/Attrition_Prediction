@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,ROC-AUC,CV ROC-AUC (mean),CV ROC-AUC (std),Train ROC-AUC
+Logistic Regression,0.83,0.5,0.882,0.638,0.923,0.864,0.035,0.883
+Decision Tree,0.843,0.55,0.431,0.484,0.68,0.623,0.036,1.0
+Random Forest,0.867,0.59,0.706,0.643,0.906,0.861,0.018,1.0
+XGBoost,0.85,0.556,0.588,0.571,0.874,0.85,0.015,1.0

@@ -1,0 +1,6 @@
+,threshold 0.50,threshold 0.70 (F1-optimised)
+Accuracy,0.843,0.9
+Precision,0.523,0.691
+Recall,0.882,0.745
+F1,0.657,0.717
+ROC-AUC,0.931,0.931

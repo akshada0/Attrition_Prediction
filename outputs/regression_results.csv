@@ -1,0 +1,4 @@
+Model,CV R2,Test R2,Test MAE,Test RMSE
+Linear Regression,0.5,0.549,0.487,0.607
+Random Forest,0.55,0.61,0.466,0.565
+XGBoost,0.521,0.599,0.467,0.572
